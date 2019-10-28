@@ -1,7 +1,7 @@
 # **Getting Started**
 
 
-## Como compilar/ejecutar Minecraft
+## Como compilar Minecraft
 
 Para compilar el proyecto se requiere instalar: 
 * Java SE Runtime Environment 8 y Java SE Development Kit 8
@@ -15,7 +15,8 @@ Pasos:
 4. Abrir el Command Prompt y actualizar la dirección a donde está ubicado la carpeta donde se extrajo el Mdk luego, para esto introducir el comando `cd`, salto de linea y introducir la dirección de la carpeta.
 5. Instalar el Workspace que usara eclipse con la siguiente linea de código: `gradlew setupDecompWorkspace`
 6. Seguidamente desempaquetar los paquetes que usará Eclipse con la siguiente linea de código: `gradlew eclipse`
-7. Abrir Eclipse y cambiar el directorio de Workspace a la carpeta eclipse que está ubicada donde se extrajo el Mdk.  
+7. Abrir Eclipse y cambiar el directorio de Workspace a la carpeta eclipse que está ubicada donde se extrajo el Mdk.
+8. Compilar el proyecto
 
 
 
