@@ -7,4 +7,4 @@
 
 [Sobre Minecraft Forge](https://github.com/Team-Software/Minecraft-mods/wiki/Sobre-Minecraft-Forge)
 
-
+[Integrantes](https://github.com/Team-Software/Minecraft-mods/wiki/Integrantes)
