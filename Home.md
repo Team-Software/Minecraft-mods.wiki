@@ -1,4 +1,4 @@
-# **Minecraft Adamantium mod Wiki**
+# **Minecraft mod Wiki**
 
 
 ## Sobre el proyecto
