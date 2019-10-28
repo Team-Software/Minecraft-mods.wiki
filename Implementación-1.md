@@ -34,4 +34,4 @@ La ubicación de los archivos relacionados al concepto si hizo a través de la A
 ## Análisis de impacto
 En un principio el impacto es bajo debido a que solo es un cambio localizado el añadir los materiales como el lingote, la pepita, la espada y sus métodos de elaboración. Sin embargo, la solicitud se torna algo compleja debido a la implementación de generación de un bloque en paralelo a la generación del mundo, así como también la funcionalidad de que al picar este se obtenga el lingote anteriormente mencionado.
 
-![Análisis de impacto](https://i.imgur.com/PWbjzEq.png)
+![Análisis de impacto](https://i.imgur.com/UVFGCet.png)
