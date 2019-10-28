@@ -16,7 +16,6 @@ Pasos:
 5. Instalar el Workspace que usara eclipse con la siguiente linea de código: `gradlew setupDecompWorkspace`
 6. Seguidamente desempaquetar los paquetes que usará Eclipse con la siguiente linea de código: `gradlew eclipse`
 7. Abrir Eclipse y cambiar el directorio de Workspace a la carpeta eclipse que está ubicada donde se extrajo el Mdk.
-8. Compilar el proyecto
 
 
 
