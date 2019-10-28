@@ -15,7 +15,7 @@ Se desea implementar nuevos ítems al juego Minecraft, relacionados a un nuevo m
 * Velocidad: Valor  que define cuánto más rápido eres con esta herramienta que con la mano
 * Encantabilidad: Capacidad de obtener mejores encantamientos
 
-•	Implementar que al picar la Mena se obtenga un Lingote de Adamantium Azul
+•	Implementar que al picar la Mena se obtenga Pepita de Adamantium Azul
 
 •	Añadir la elaboración de la Espada, Lingote y Pepita de Adamantium Azul a partir de los materiales añadidos
 
