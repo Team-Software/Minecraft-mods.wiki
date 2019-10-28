@@ -29,6 +29,7 @@ Se desea implementar nuevos ítems al juego Minecraft, relacionados a un nuevo m
 La ubicación de los archivos relacionados al concepto si hizo a través de la API MinecraftForge. Para poder crear herramientas era necesario crear un ToolMaterial (clase para materiales de fabricación); sin embargo, esta es una clase que no permite crear una nueva instancia debido a que está catalogada como enum. Por lo tanto, a partir del EnumHelper que posee esta API se pudo acceder a las clases que necesitábamos y que estaban relacionadas a la creación de Herramientas. A partir de aquí cada vez que queríamos agregar una nueva clase, se indagó entre las diferentes clases del programa hasta dar con los clases que nos sirvieran para implementar las funcionalidades correspondientes. En este sentido se utilizó la API MinecraftForge, EnumHelper y la exploración manual entre clases a través del software Eclipse, una plataforma de software compuesto por un conjunto de herramientas de programación de código abierto multiplataforma.
 
 ![localizacion1](https://i.imgur.com/wJN9EGK.png)
+
 ![localizacion2](https://i.imgur.com/3S3thLw.png)
 ***
 
