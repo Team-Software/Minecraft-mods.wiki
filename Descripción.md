@@ -4,6 +4,7 @@ Minecraft Forge es un cargador y API de modding de código abierto diseñado par
 ![Minecraft Forge v1.10.2](https://gamepedia.cursecdn.com/minecraft_gamepedia/f/fe/Minecraft_Forge_Initialized.png?version=36929a558e67b66eb2d50bacf3f2b839)
 
 ***
+## Descripción
 
 La mayoría de los mods modernos usan Forge para agregarse a Vanilla Minecraft, algunos mods que admiten Forge se enumeran en su sitio web.
 
