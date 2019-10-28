@@ -8,7 +8,7 @@ Minecraft Forge es un cargador y API de modding de código abierto diseñado par
 
 La mayoría de los mods modernos usan Forge para agregarse a Vanilla Minecraft, algunos mods que admiten Forge se enumeran en su sitio web.
 
-Las modificaciones de Forge solo funcionan con Forge. Forge procesa mods de manera diferente a Modloader, por lo que solo ciertos mods pueden funcionar con los dos.
+Los mods de Forge solo funcionan con Forge. Forge procesa mods de manera diferente a Modloader, por lo que solo ciertos mods pueden funcionar con los dos.
 
 Es posible que el usuario quiera ver si el mod que desea admite Forge.
 
