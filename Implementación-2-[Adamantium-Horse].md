@@ -24,7 +24,7 @@ El siguiente diagrama ilustra las clases revisadas y relacionadas a la solicitud
 **Funcionalidad de espada**
 ![Funcionalidad de espada](https://i.imgur.com/fjY2WDA.png)
 
-**Drop de Adamantium Bone **
+**Drop de Adamantium Bone**
 ![Drop Adamantium Bone ](https://i.imgur.com/2j0gh1X.png)
 
 ![Drop Adamantium Bone2](https://i.imgur.com/GjDUlKz.png)
